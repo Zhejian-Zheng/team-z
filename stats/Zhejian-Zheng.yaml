@@ -1,5 +1,5 @@
 username: Zhejian-Zheng
-updatedAt: 2026-11-28T14:39:55.689Z
+updatedAt: 2026-11-29T01:41:20.287Z
 skills:
   Applications:
     count: 13
@@ -9,11 +9,11 @@ interventions:
   interrupt: 0
   toolReject: 0
   correction: 182
-prompts: 22035
+prompts: 22044
 tokens:
-  input: 862979623
-  output: 69619253
-  cacheRead: 17337066240
+  input: 863196794
+  output: 69826388
+  cacheRead: 17369693056
   cacheCreation: 0
 daily:
   2026-09-30:
@@ -518,15 +518,26 @@ daily:
     cacheEligibleInputTokens: 12774917
     priceVersion: litellm-2026-10-31-b264711
   2026-11-28:
-    sessionsEnded: 5
-    sessionsSucceeded: 5
-    promptTurns: 10
-    durationMs: 2820880
+    sessionsEnded: 7
+    sessionsSucceeded: 7
+    promptTurns: 21
+    durationMs: 10885172
     sessionsCorrected: 0
-    pricedRequests: 60
-    costMicros: 1647225
-    cacheReadTokens: 6827008
-    cacheEligibleInputTokens: 7122435
+    pricedRequests: 170
+    costMicros: 6618467
+    cacheReadTokens: 39453824
+    cacheEligibleInputTokens: 39966422
+    priceVersion: litellm-2026-10-31-b264711
+  2026-11-29:
+    sessionsEnded: 0
+    sessionsSucceeded: 0
+    promptTurns: 0
+    durationMs: 0
+    sessionsCorrected: 0
+    pricedRequests: 30
+    costMicros: 3552060
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
@@ -534,11 +545,11 @@ attended:
     interrupt: 0
     toolReject: 0
     correction: 4
-  prompts: 438
+  prompts: 447
   tokens:
-    input: 8841310
-    output: 798497
-    cacheRead: 125354496
+    input: 9058481
+    output: 1005632
+    cacheRead: 157981312
     cacheCreation: 0
   daily:
     2026-10-23:
@@ -853,23 +864,34 @@ attended:
       cacheEligibleInputTokens: 12774917
       priceVersion: litellm-2026-10-31-b264711
     2026-11-28:
-      sessionsEnded: 5
-      sessionsSucceeded: 5
-      promptTurns: 10
-      durationMs: 2820880
+      sessionsEnded: 7
+      sessionsSucceeded: 7
+      promptTurns: 21
+      durationMs: 10885172
       sessionsCorrected: 0
-      pricedRequests: 60
-      costMicros: 1647225
-      cacheReadTokens: 6827008
-      cacheEligibleInputTokens: 7122435
+      pricedRequests: 170
+      costMicros: 6618467
+      cacheReadTokens: 39453824
+      cacheEligibleInputTokens: 39966422
+      priceVersion: litellm-2026-10-31-b264711
+    2026-11-29:
+      sessionsEnded: 0
+      sessionsSucceeded: 0
+      promptTurns: 0
+      durationMs: 0
+      sessionsCorrected: 0
+      pricedRequests: 30
+      costMicros: 3552060
+      cacheReadTokens: 0
+      cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
 outcomes:
   attended:
     none:
-      sessions: 110
+      sessions: 114
       tokens:
-        input: 4382510
-        output: 527169
+        input: 4450585
+        output: 534542
       interventions: 1
     commit:
       sessions: 1
